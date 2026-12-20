@@ -1,5 +1,7 @@
 # rdh/recipes README
 
+[View recipes on GitHub Pages](https://rdh.github.io/recipes/)
+
 ## Getting Started
 
 ### Prerequisites

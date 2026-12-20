@@ -27,6 +27,7 @@ title: Recipes
 - [Mashed Potatoes](https://thesaltymarshmallow.com/instant-pot-mashed-potatoes/)
 
 ## Soups
+- [Avgolemono Greek Soup](https://instantpot.com/blogs/recipes/avgolemono-greek-soup)
 - [Black Bean Soup](https://frommybowl.com/instant-pot-black-bean-soup/)
 - [Butternut Cauliflower Soup](https://peasandcrayons.com/2016/09/pressure-cooker-butternut-cauliflower-soup.html?fbclid=IwAR3p9h-z1UXBj-87Cyebxg9NVJl1U1QsG_daRC3z7D_aj6S9Ecfm7mO6Jss)
 - [Cauliflower Soup](https://kalynskitchen.com/instant-pot-low-carb-loaded-cauliflower-soup/)
@@ -50,6 +51,7 @@ title: Recipes
 - [Easy Baked Chicken Thighs](https://www.thekitchn.com/how-to-cook-chicken-thighs-recipe-23575992)
 - [Ginger Molasses Cookies](https://www.bostonchefs.com/recipe/joanne-changs-ginger-molasses-cookies/)
 - [Meatloaf](https://www.spendwithpennies.com/best-meatloaf-recipe/#wprm-recipe-container-140708)
+- [Meyer Lemon Bars](https://www.bowlofdelicious.com/easy-meyer-lemon-bars/)
 - [Muffins](https://www.food.com/recipe/low-carb-almond-meal-muffins-415803)
 - [Wings](https://www.buzzfeed.com/mercedessandoval/you-need-to-make-this-healthier-spin-on-chicken-wings-asap)
 
