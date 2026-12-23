@@ -52,6 +52,7 @@ title: Recipes
 - [Ginger Molasses Cookies](https://www.bostonchefs.com/recipe/joanne-changs-ginger-molasses-cookies/)
 - [Meatloaf](https://www.spendwithpennies.com/best-meatloaf-recipe/#wprm-recipe-container-140708)
 - [Meyer Lemon Bars](https://www.bowlofdelicious.com/easy-meyer-lemon-bars/)
+- [Meyer Lemon Ricotta Cookies](https://www.cooksrecipes.com/cookie/meyer_lemon_ricotta_cookies_recipe.html)
 - [Muffins](https://www.food.com/recipe/low-carb-almond-meal-muffins-415803)
 - [Wings](https://www.buzzfeed.com/mercedessandoval/you-need-to-make-this-healthier-spin-on-chicken-wings-asap)
 
