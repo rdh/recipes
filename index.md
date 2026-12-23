@@ -49,11 +49,14 @@ title: Recipes
 # Oven
 - [Banana Bread](https://natashaskitchen.com/banana-bread-recipe-video/)
 - [Easy Baked Chicken Thighs](https://www.thekitchn.com/how-to-cook-chicken-thighs-recipe-23575992)
-- [Ginger Molasses Cookies](https://www.bostonchefs.com/recipe/joanne-changs-ginger-molasses-cookies/)
 - [Meatloaf](https://www.spendwithpennies.com/best-meatloaf-recipe/#wprm-recipe-container-140708)
-- [Meyer Lemon Bars](https://www.bowlofdelicious.com/easy-meyer-lemon-bars/)
 - [Muffins](https://www.food.com/recipe/low-carb-almond-meal-muffins-415803)
 - [Wings](https://www.buzzfeed.com/mercedessandoval/you-need-to-make-this-healthier-spin-on-chicken-wings-asap)
+
+## Desserts
+- [Ginger Molasses Cookies](https://www.bostonchefs.com/recipe/joanne-changs-ginger-molasses-cookies/)
+- [Meyer Lemon Bars](https://www.bowlofdelicious.com/easy-meyer-lemon-bars/)
+- [Meyer Lemon Ricotta Cookies](https://www.cooksrecipes.com/cookie/meyer_lemon_ricotta_cookies_recipe.html)
 
 # Salads
 - [Black Bean Salad with Corn & Avocado](https://www.thekitchn.com/bean-salad-22925264)
