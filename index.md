@@ -15,10 +15,6 @@ title: Recipes
 - [Sausage Curls](https://pressureluckcooking.com/instant-pot-sausage-curls/)
 - [Vegetable and Paneer Biryani](https://ministryofcurry.com/vegetable-paneer-biryani-instant-pot/#recipe)
 
-## Desserts
-- [Cheesecake](https://www.ourpaleolife.com/instant-pot-low-carb-cheesecake-keto-primal/)
-- [Tiramisu](https://tastesbetterfromscratch.com/easy-tiramisu/)
-
 ## Sides
 - [Cauliflower](https://realfoodrealdeals.com/instant-pot-cauliflower/)
 - [Creamed Spinach](https://www.staysnatched.com/instant-pot-creamed-spinach/)
@@ -53,10 +49,12 @@ title: Recipes
 - [Muffins](https://www.food.com/recipe/low-carb-almond-meal-muffins-415803)
 - [Wings](https://www.buzzfeed.com/mercedessandoval/you-need-to-make-this-healthier-spin-on-chicken-wings-asap)
 
-## Desserts
+# Desserts
+- [Cheesecake](https://www.ourpaleolife.com/instant-pot-low-carb-cheesecake-keto-primal/)
 - [Ginger Molasses Cookies](https://www.bostonchefs.com/recipe/joanne-changs-ginger-molasses-cookies/)
 - [Meyer Lemon Bars](https://www.bowlofdelicious.com/easy-meyer-lemon-bars/)
 - [Meyer Lemon Ricotta Cookies](https://www.cooksrecipes.com/cookie/meyer_lemon_ricotta_cookies_recipe.html)
+- [Tiramisu](https://tastesbetterfromscratch.com/easy-tiramisu/)
 
 # Salads
 - [Black Bean Salad with Corn & Avocado](https://www.thekitchn.com/bean-salad-22925264)
